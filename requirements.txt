@@ -1,0 +1,2 @@
+pillow==11.3.0
+lrtools @ git+https://github.com/fdenivac/Lightroom-SQL-tools@d6085a30949b6c2f0f3cf260c954dabeabab5d2c
